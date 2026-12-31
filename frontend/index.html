@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NFT Marketplace (demo)</title>
+<style>body{font-family:system-ui,sans-serif;max-width:960px;margin:2rem auto;padding:0 1rem}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:1rem}
+article{border:1px solid #ccc;border-radius:.75rem;padding:1rem}.warn{background:#fff3cd;padding:.75rem;border-radius:.5rem}</style>
+</head><body>
+<h1>NFT Marketplace</h1>
+<p class="warn"><strong>Demo UI.</strong> Sample listings only — no wallet, no real NFTs or sales.
+Contracts are unaudited/testnet-only; see README.</p>
+<label>Collection <select id="collection"><option value="">All</option>
+<option>Demo Apes</option><option>Demo Pixels</option></select></label>
+<label>Max price (ETH) <input id="maxPrice" type="number" step="0.1" placeholder="any"></label>
+<p id="stats" role="status"></p>
+<section id="grid"></section>
+<h2>Seller proceeds calculator</h2>
+<label>Sale price (ETH) <input id="price" type="number" step="0.1" value="2.5"></label>
+<button id="calc">Calculate split</button>
+<p id="splitOut"></p>
+<script src="app.js"></script>
+</body></html>
