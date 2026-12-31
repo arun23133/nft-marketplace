@@ -1,0 +1,9 @@
+{
+  "name": "Example Collection #1",
+  "description": "Sample ERC-721 metadata. Host files like this (1.json, 2.json, ...) at the collection baseURI, e.g. ipfs://<CID>/",
+  "image": "ipfs://<CID>/1.png",
+  "attributes": [
+    { "trait_type": "Background", "value": "Blue" },
+    { "trait_type": "Rarity", "value": "Common" }
+  ]
+}
